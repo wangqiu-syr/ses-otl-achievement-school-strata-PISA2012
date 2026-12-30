@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: Code and Results"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/wangqiu-syr/ses-otl-achievement-school-strata-PISA2012"
+keywords:
+  - socioeconomic status
+  - opportunity to learn
+  - multilevel mediation
+  - cross-classified models
+  - MAIHDA
+  - PISA 2012
+authors:
+  - family-names: Wang
+    given-names: Qiu
+    affiliation: Syracuse University
+    orcid: "https://orcid.org/0000-0003-1635-8050"

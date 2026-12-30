@@ -1,0 +1,8 @@
+"share","SES","OTL","Mathematics"
+"Schools (R2_sch)",".255",".110",".236"
+"Strata (R2_str)",".159",".046",".147"
+"Schools and strata (R2_both)",".301",".128",".284"
+"Unique to schools (U_sch)",".142",".082",".137"
+"Unique to strata (U_str)",".046",".018",".047"
+"Common (kappa)",".113",".028",".100"
+"kappa/R2_str",".71",".60",".68"

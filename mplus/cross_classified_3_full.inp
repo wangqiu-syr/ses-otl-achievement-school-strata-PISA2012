@@ -1,0 +1,38 @@
+TITLE: With school-mean and stratum-mean SES (Mathematics, plausible value 1)
+DATA:
+  FILE = "MAT1.dat";
+VARIABLE:
+  NAMES ARE STR SCH SESw OTLw SESg OTLg SES OTL Y SESstr OTLstr SESsch OTLsch
+    SESschc OTLschc SESstrc OTLstrc;
+  MISSING ARE ALL (-999);
+  USEVARIABLES = SESg OTLg Y SESschc SESstrc;
+  WITHIN = SESg;
+  BETWEEN = (SCH) SESschc (STR) SESstrc;
+  CLUSTER = SCH STR;
+ANALYSIS:
+  TYPE = CROSSCLASSIFIED;
+  ESTIMATOR = BAYES;
+  CHAINS = 2;
+  PROCESSORS = 2;
+  FBITERATIONS = 100000;
+  BSEED = 20261407;
+MODEL:
+  %WITHIN%
+  OTLg ON SESg (aw);
+  Y ON OTLg (bw);
+  Y ON SESg (cw);
+  %BETWEEN SCH%
+  OTLg ON SESschc (ab_s);
+  Y ON OTLg (bb_s);
+  Y ON SESschc (cb_s);
+  %BETWEEN STR%
+  OTLg ON SESstrc (ab_t);
+  Y ON OTLg (bb_t);
+  Y ON SESstrc (cb_t);
+MODEL CONSTRAINT:
+  NEW(ind_w ind_s ind_t);
+  ind_w = aw * bw;
+  ind_s = ab_s * bb_s;
+  ind_t = ab_t * bb_t;
+OUTPUT: TECH1 TECH8;
+

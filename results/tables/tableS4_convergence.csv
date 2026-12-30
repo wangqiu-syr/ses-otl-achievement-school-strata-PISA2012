@@ -1,0 +1,5 @@
+"model","runs","default_prior","informative_prior","informative_prior_after_reruns"
+"Random intercepts only",30,24,28,30
+"With school-mean SES",30,22,30,30
+"With school-mean and stratum-mean SES",30,26,28,30
+"Total",90,72,86,90

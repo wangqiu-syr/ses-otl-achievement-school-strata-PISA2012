@@ -1,0 +1,28 @@
+TITLE: Random intercepts only (Mathematics, plausible value 1)
+DATA:
+  FILE = "MAT1.dat";
+VARIABLE:
+  NAMES ARE STR SCH SESw OTLw SESg OTLg SES OTL Y SESstr OTLstr SESsch OTLsch
+    SESschc OTLschc SESstrc OTLstrc;
+  MISSING ARE ALL (-999);
+  USEVARIABLES = SESg OTLg Y  ;
+  WITHIN = SESg;
+  CLUSTER = SCH STR;
+ANALYSIS:
+  TYPE = CROSSCLASSIFIED;
+  ESTIMATOR = BAYES;
+  CHAINS = 2;
+  PROCESSORS = 2;
+  FBITERATIONS = 100000;
+  BSEED = 20261405;
+MODEL:
+  %WITHIN%
+  OTLg ON SESg (aw);
+  Y ON OTLg (bw);
+  Y ON SESg (cw);
+  %BETWEEN SCH%
+  OTLg WITH Y;
+  %BETWEEN STR%
+  OTLg WITH Y;
+OUTPUT: TECH1 TECH8;
+

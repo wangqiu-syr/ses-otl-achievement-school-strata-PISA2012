@@ -1,0 +1,38 @@
+TITLE: Strata only (Mathematics, plausible value 1)
+DATA:
+  FILE = "MAT1.dat";
+VARIABLE:
+  NAMES ARE STR SCH SESw OTLw SESg OTLg SES OTL Y SESstr OTLstr SESsch OTLsch
+    SESschc OTLschc SESstrc OTLstrc;
+  MISSING ARE ALL (-999);
+  USEVARIABLES = SESw OTLw SESstr OTLstr Y;
+  WITHIN = SESw OTLw;
+  BETWEEN = SESstr OTLstr;
+  CLUSTER = STR;
+ANALYSIS:
+  TYPE = TWOLEVEL;
+  ESTIMATOR = BAYES;
+  CHAINS = 2;
+  PROCESSORS = 2;
+  FBITERATIONS = 100000;
+  BSEED = 20261400;
+MODEL:
+  %WITHIN%
+  OTLw ON SESw (aw);
+  Y ON OTLw (bw);
+  Y ON SESw (cw);
+  %BETWEEN%
+  OTLstr ON SESstr (ab);
+  Y ON OTLstr (bb);
+  Y ON SESstr (cb);
+MODEL CONSTRAINT:
+  NEW(ind_w ind_b tot_w tot_b pm_w pm_b dind);
+  ind_w = aw * bw;
+  ind_b = ab * bb;
+  tot_w = aw * bw + cw;
+  tot_b = ab * bb + cb;
+  pm_w = aw * bw / (aw * bw + cw);
+  pm_b = ab * bb / (ab * bb + cb);
+  dind = ab * bb - aw * bw;
+OUTPUT: TECH1 TECH8;
+

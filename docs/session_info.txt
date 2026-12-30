@@ -1,0 +1,14 @@
+R version 4.5.1 (2025-06-13 ucrt)
+Platform: x86_64-w64-mingw32
+
+R packages
+  haven 2.5.5
+  data.table 1.18.6.1
+  glmmTMB 1.1.15.2
+  lme4 2.0.6
+  MASS 7.3.65
+  parallel 4.5.1
+
+Other software
+  Mplus 9.1
+  Windows PowerShell 5.1
