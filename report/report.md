@@ -1,6 +1,6 @@
 # Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.0 · December 2026 · Code and results: https://doi.org/10.5281/zenodo.25778868
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.1 · December 2026 · Code and results: https://doi.org/10.5281/zenodo.25778867
 
 Text and figures: [CC BY 4.0](../LICENSE-report). Code: [MIT](../LICENSE). How to reproduce every number: the [README](../README.md). PDF: [report.pdf](report.pdf). Supplement: [supplement.md](supplement.md).
 
@@ -298,7 +298,7 @@ In the US PISA 2012 sample, the slope of OTL on SES and the total slope of achie
 
 ## Data and Code Availability
 
-The PISA 2012 data are publicly available from the OECD. The code, Mplus input files, and saved results are archived on Zenodo (https://doi.org/10.5281/zenodo.25778868) and maintained on GitHub (https://github.com/wangqiu-syr/ses-otl-achievement-school-strata-PISA2012). No student-level data are included in the repository.
+The PISA 2012 data are publicly available from the OECD. The code, Mplus input files, and saved results are archived on Zenodo (https://doi.org/10.5281/zenodo.25778867) and maintained on GitHub (https://github.com/wangqiu-syr/ses-otl-achievement-school-strata-PISA2012). No student-level data are included in the repository.
 
 ## AI Assistance
 

@@ -2,9 +2,8 @@
 
 **Report:** *Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012*
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050), Syracuse University · Version 1.0.0 · December 2026 · **[Read the report](report/report.md)** ([PDF](report/report.pdf)) · [Supplement](report/supplement.md) ([PDF](report/supplement.pdf))
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050), Syracuse University · Version 1.0.1 · December 2026 · DOI [10.5281/zenodo.25778867](https://doi.org/10.5281/zenodo.25778867) · **[Read the report](report/report.md)** ([PDF](report/report.pdf)) · [Supplement](report/supplement.md) ([PDF](report/supplement.pdf))
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25778867-1682D4)](https://doi.org/10.5281/zenodo.25778867)
 ![R 4.5.1](https://img.shields.io/badge/R-4.5.1-276DC3?logo=r&logoColor=white)
 ![Mplus 9.1](https://img.shields.io/badge/Mplus-9.1-6f42c1)
 ![Data: PISA 2012, OECD](https://img.shields.io/badge/data-PISA_2012,_OECD-0969da)
@@ -201,9 +200,7 @@ Claude (Anthropic) assisted with code writing and with drafting and editing the 
 
 ## How to cite
 
-> Wang, Q. (2026). *Schools and demographic strata in the association of socioeconomic status, opportunity to learn, and achievement: A cross-classified analysis of US PISA 2012* (Version 1.0.0) [Report and computer software]. Zenodo. https://doi.org/10.5281/zenodo.25778868
-
-This DOI is for version 1.0.0. The DOI for all versions, which always opens the latest one, is https://doi.org/10.5281/zenodo.25778867.
+Report and code: Wang, Q. (2026). *Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012* (Version 1.0.1) [Computer software and report]. Zenodo. https://doi.org/10.5281/zenodo.25778867 (all versions)
 
 Citation metadata are in [CITATION.cff](CITATION.cff). Please also cite the earlier studies of the triangle:
 

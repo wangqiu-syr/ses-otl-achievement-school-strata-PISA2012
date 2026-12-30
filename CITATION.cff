@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
 title: "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: Code and Results"
-version: "1.0.0"
-doi: "10.5281/zenodo.25778868"
+version: "1.0.1"
+doi: "10.5281/zenodo.25778867"
 date-released: "2026-12-30"
 license: MIT
 repository-code: "https://github.com/wangqiu-syr/ses-otl-achievement-school-strata-PISA2012"
