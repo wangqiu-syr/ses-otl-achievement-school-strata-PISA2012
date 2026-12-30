@@ -1,6 +1,6 @@
 # Supplement to "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012"
 
-Qiu Wang (Syracuse University) · Version 1.0.0 · December 2026
+Qiu Wang (Syracuse University) · Version 1.0.0 · December 2026 · Code and results: https://doi.org/10.5281/zenodo.25778868
 
 Symbols and abbreviations are those of the report. SES = socioeconomic status. OTL = opportunity to learn. Achievement is in PISA points divided by 10.
 
