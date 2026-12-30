@@ -32,7 +32,7 @@ Where is the association among SES, OTL, and achievement located: within schools
 
 The estimates are unweighted, associational, and exploratory. "Indirect effect" is the usual name for a part of a statistical decomposition. It does not mean that SES or OTL causes achievement.
 
-## The study in one figure: School sorting, intersectional strata, and cross-classified models
+## Six Hypotheses in one figure: School sorting, intersectional strata, and cross-classified models
 
 <p align="center"><img src="results/figures/figure_anatomy_readme.png" width="760" alt="Six panels: sorting of strata over schools, explained variance, slopes within and between schools, the slope when schools are omitted, slopes with strata held constant, and contextual indirect effects at the school and stratum levels"></p>
 
