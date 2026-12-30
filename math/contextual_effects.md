@@ -50,7 +50,7 @@ Mathematics, cross-classified model with the informative prior, posterior median
 
 | $a_W$ | $b_W$ | $c'_W$ | $\gamma^M_{sch}$ | $b_{sch}$ | $\gamma^Y_{sch}$ |
 |---:|---:|---:|---:|---:|---:|
-| .155 | 3.41 | 1.86 | .244 | 6.87 | 1.52 |
+| .155 | 3.41 | 1.85 | .244 | 6.87 | 1.52 |
 
 | Quantity | From the medians | Compare with |
 |---|---:|---|

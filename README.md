@@ -1,4 +1,4 @@
-# School Sorting, Intersectional Strata, and Cross-Classified Modeling of the SES–OTL–Achievement Triangle (US PISA 2012)
+# School Sorting, Intersectional Stratification, and Cross-Classified Modeling of the SES–OTL–Achievement Triangle (US PISA 2012)
 
 **Report:** *Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012*
 
@@ -7,7 +7,7 @@
 ![R 4.5.1](https://img.shields.io/badge/R-4.5.1-276DC3?logo=r&logoColor=white)
 ![Mplus 9.1](https://img.shields.io/badge/Mplus-9.1-6f42c1)
 ![Data: PISA 2012, OECD](https://img.shields.io/badge/data-PISA_2012,_OECD-0969da)
-![Analyses: exploratory, not preregistered](https://img.shields.io/badge/analyses-exploratory,_not_preregistered-e36209)
+![Analysis: stratification and cross-classified model](https://img.shields.io/badge/analysis-stratification_and_cross--classified_model-e36209)
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-2E7D32)](LICENSE)
 [![Report license: CC BY 4.0](https://img.shields.io/badge/report-CC_BY_4.0-A0522D)](LICENSE-report)
 
@@ -36,14 +36,14 @@ The estimates are unweighted, associational, and exploratory. "Indirect effect" 
 
 <p align="center"><img src="results/figures/figure_anatomy_readme.png" width="760" alt="Six panels: sorting of strata over schools, explained variance, slopes within and between schools, the slope when schools are omitted, slopes with strata held constant, and contextual indirect effects at the school and stratum levels"></p>
 
-- **A. Sorting.** When strata are spread evenly over schools, the two groupings share no variance. When each school has one stratum, schools explain all that strata explain. The panel is schematic. In the US data the shared proportion is .71.
-- **B. Overlap.** Schools and strata share part of the explained variance of SES. For OTL, the part unique to schools is larger than the part unique to strata.
-- **C. School approach.** The slope of OTL on SES is steeper between schools than within schools. H3 also concerns the slope of achievement on OTL, which is not shown.
-- **D. Strata-only approach.** When schools are omitted, the student-level slope mixes the within-school slope with the steeper between-school part.
-- **E. Strata held constant.** The between-school slope remains steeper than the within-school slope. The within-school slope shows no detectable change.
-- **F. Cross-classified approach.** The contextual indirect effect is above zero at the school level in five of six outcomes. At the stratum level, zero is not ruled out in any outcome.
+- **A. Sorting.** When strata are spread evenly over schools, the two groupings share no variance. When each school has one stratum, schools explain all that strata explain. The panel is schematic. κ/*R*²<sub>str</sub> is the proportion of the variance explained by strata that schools also explain: 0 = no overlap, 1 = full overlap. In the US data it is .71.
+- **B. Overlap.** Schools and strata share part of the explained variance of SES. Schools explain .142 + .113 = .255, strata explain .113 + .046 = .159, and .113/.159 = .71. For OTL, the part unique to schools is larger than the part unique to strata.
+- **C. School approach.** The slope of OTL on SES is steeper between schools than within schools. The positions of the five schools are illustrative. H3 also concerns the slope of achievement on OTL, which is not shown.
+- **D. Strata-only approach.** When schools are omitted, the student-level slope mixes the within-school slope with the steeper between-school part. The weights are the shares of the SES variance within strata: .791 lies within schools and .209 between schools. The within-school slope is .152 here and .161 in C because D holds strata constant.
+- **E. Strata held constant.** The between-school slope remains steeper than the within-school slope: .394 − .161 = .233. The share attributable to strata is the relative decrease from .433 to .394. A negative share would mean that the slope becomes steeper when strata are held constant. The within-school slope shows no detectable change.
+- **F. Cross-classified approach.** The contextual indirect effect is above zero at the school level in five of six outcomes. The exception is problem solving. At the stratum level, zero is not ruled out in any outcome. The stratum intervals are 3 to 5 times as wide as the school intervals, so a stratum point to the right of a school point does not show a larger effect.
 
-Intervals are 95% confidence intervals in C and E and 95% credible intervals in F. Figure 2 of the report shows how the three approaches group the same students.
+Blue = schools, green = strata, gold = common to both, gray = within schools. Intervals are 95% confidence intervals in C and E and 95% credible intervals in F. Differences are computed from unrounded values. Figure 2 of the report shows how the three approaches group the same students. Its panel letters and line types differ from those of this figure.
 
 ## In practice
 
@@ -206,7 +206,7 @@ Citation metadata are in [CITATION.cff](CITATION.cff). Please also cite the earl
 
 > Wang, Q., & Zhang, Y. (2026a). *Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012* [Preprint]. https://doi.org/10.5281/zenodo.24665331
 >
-> Wang, Q., & Zhang, Y. (2026b). *Opportunity to learn, socioeconomic status and school ICT in US achievement: From TIMSS 2011 to PISA 2012* [Preprint]. EdArXiv. https://doi.org/10.35542/osf.io/xsv5g_v1
+> Wang, Q., & Zhang, Y. (2026b). *Opportunity to learn, socioeconomic status and school ICT in US achievement: From TIMSS 2011 to PISA 2012* [Preprint]. EdArXiv. https://osf.io/preprints/edarxiv/xsv5g_v1
 >
 > Wang, Q., & Zhang, Y. (2026c). *Where opportunity to learn is sorted: A two-level iron triangle of SES, OTL and achievement in US PISA 2012* [Preprint]. EdArXiv. https://doi.org/10.35542/osf.io/2zm94_v1
 

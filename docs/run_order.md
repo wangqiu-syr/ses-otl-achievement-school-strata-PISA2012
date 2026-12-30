@@ -15,11 +15,11 @@ Run every script from the repository root. Copy `config.example.R` to `config.R`
 | `R/06_mplus_results.R` | Estimates and convergence | Mplus outputs | `mplus_estimates.csv`, `mplus_runs.csv` | 1 minute |
 | `R/07_between_school_effect.R` | Between-school indirect effect | Posterior draws | `between_school_effect.csv` | Under 1 minute |
 | `R/08_simulation1_number_of_strata.R` | First simulation, 54 settings | None | `simulation1.csv` | About 2 hours |
-| `R/09_simulation2_calibration.R` | Settings of the second simulation | None | `simulation2_sorting.csv`, `simulation2_matched_variances.csv` | 1 minute |
+| `R/09_simulation2_calibration.R` | Settings of the second simulation | `students.csv` | `simulation2_sorting.csv`, `simulation2_matched_variances.csv` | 1 minute |
 | `R/10_simulation2_inputs.R` | 160 simulated datasets and inputs | Script 09, `students.csv` | Mplus files (outside) | 1 minute |
 | `R/05_run_mplus.ps1 -Folder mplus_simulation2` | 160 runs | Script 10 | Mplus outputs (outside) | About 1.5 hours |
 | `R/05_run_mplus.ps1 -Folder mplus_simulation2_default` | 40 runs with the default prior | Script 10 | Mplus outputs (outside) | About 20 minutes |
-| `R/11_simulation2_results.R` | Summary of the second simulation | Mplus outputs | `simulation2_settings.csv`, `simulation2_default_prior.csv`, `simulation2_intervals.csv` | 1 minute |
+| `R/11_simulation2_results.R` | Summary of the second simulation | Mplus outputs, `students.csv` | `simulation2_settings.csv`, `simulation2_default_prior.csv`, `simulation2_intervals.csv` | 1 minute |
 | `R/12_tables.R` | Tables 3 to 7 and S1 to S7 | `results/*.csv` | `results/tables/` | Seconds |
 | `R/13_figures.R` | Figures 1 and S1 to S3 | `results/` | `results/figures/` | Seconds |
 | `R/14_figure_anatomy.R` | Anatomy of the hypotheses: figure of the report and figure of the README | Script 12, `results/` | `figure_anatomy.png`, `figure_anatomy_readme.png` in `results/figures/` | Seconds |
