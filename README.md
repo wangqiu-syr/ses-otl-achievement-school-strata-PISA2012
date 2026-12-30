@@ -16,7 +16,7 @@ This repository is the replication package for the report. It has two parts:
 - **The study.** Students belong to a school and to a demographic stratum at the same time, and the two groupings overlap because students are sorted into schools. The study places both groupings in one cross-classified mediation model of socioeconomic status (SES), opportunity to learn (OTL), and achievement. It uses 2,830 students in 136 US schools and 10 intersectional strata (gender by race/ethnicity), with six achievement outcomes.
 - **The code.** R scripts and Mplus input files for the variance shares, the slopes, the cross-classified models, and two simulations. The saved results rebuild the numerical tables and all figures without the data and without Mplus.
 
-**Go to:** [Key findings](#key-findings) · [The study in one figure](#the-study-in-one-figure-school-sorting-intersectional-strata-and-cross-classified-models) · [In practice](#in-practice) · [Results](#results) · [Data](#data) · [Reproduce](#reproduce) · [How to cite](#how-to-cite)
+**Go to:** [Key findings](#key-findings) · [Six hypotheses in one figure](#six-hypotheses-in-one-figure-school-sorting-intersectional-strata-and-cross-classified-models) · [In practice](#in-practice) · [Results](#results) · [Data](#data) · [Reproduce](#reproduce) · [How to cite](#how-to-cite)
 
 ## Key findings
 
@@ -32,7 +32,7 @@ Where is the association among SES, OTL, and achievement located: within schools
 
 The estimates are unweighted, associational, and exploratory. "Indirect effect" is the usual name for a part of a statistical decomposition. It does not mean that SES or OTL causes achievement.
 
-## Six Hypotheses in one figure: School sorting, intersectional strata, and cross-classified models
+## Six hypotheses in one figure: School sorting, intersectional strata, and cross-classified models
 
 <p align="center"><img src="results/figures/figure_anatomy_readme.png" width="760" alt="Six panels: sorting of strata over schools, explained variance, slopes within and between schools, the slope when schools are omitted, slopes with strata held constant, and contextual indirect effects at the school and stratum levels"></p>
 
